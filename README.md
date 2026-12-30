@@ -29,6 +29,23 @@ That's just good operational security.
 
 ---
 
+## SMITHIBLE LABELS
+
+Geonosis distributes smithible labels. Each spool label
+listed in `master/spool/print_true/labels/MANIFEST.json`
+carries a `<metadata class="smithdna">` block, a
+machine-readable record of what the label is, including
+two status fields (`smith_status` and `smith_not_golden`).
+
+The status fields inside each label's smithdna block are the generator's birth record; a label's standing is derived from its pinned record and is never stored in the file.
+
+`MANIFEST.json` beside the labels lists the sha256 of
+every label file in this release.
+
+AI-assisted: the Smith Maker toolchain, its records and this release were developed with AI agents (Claude, GPT, Grok) under human direction. Every label is generated from catalog data and carries its own machine-readable record (the smithdna block).
+
+---
+
 ## QUICK BRIEF
 *You have 90 seconds.*
 
@@ -45,6 +62,11 @@ That's just good operational security.
 
 - Gray Elvish set is complete but some labels retain
   English text pending better translation
+- Spool sheets, cuts, PDFs and all language sets are
+  June-2026 artwork under the previous names until a
+  later release. So are 14 spool labels, the ones that
+  `MANIFEST.json` does not list: they carry no smithdna
+  block, and their replacements need a correction first
 - Camera calibration required before cutting or
   your cuts will be decorative not functional
 - Some filament types have traits that affect label

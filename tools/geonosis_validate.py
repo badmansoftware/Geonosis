@@ -11,7 +11,9 @@ Gate (per file):
   1. zero-trace: grep -ci "provenance|data-source|data-origin|internal-only"
      == 0   (case-insensitive, whole-file)
   2. root width/height end in 'mm'; viewBox ratio matches width:height
-  3. no <metadata>, <script>, or display:none instruction groups
+  3. no <metadata> except one smithdna block (SVG namespace, class="smithdna",
+     nothing inside but JSON text); no <script>; no display:none instruction
+     groups
   4. (labels only) renders pixel-identical at 300dpi to the source artwork
   5. PDF MediaBox matches the SVG mm size within tol (default 0.05mm)
 
@@ -20,7 +22,7 @@ Usage:
   python3 tools/geonosis_validate.py pixel    SRC.svg OUT.svg [--dpi 300]
   python3 tools/geonosis_validate.py pdf      OUT.svg OUT.pdf [--expect WxH]
 """
-import argparse, re, sys, math
+import argparse, functools, json, re, sys, math
 from pathlib import Path
 
 PT_PER_MM = 72.0 / 25.4
@@ -80,13 +82,36 @@ def check_mm(path: Path):
     return ok, (w_mm, h_mm), msgs
 
 
+def _smithdna_fault(el):
+    """Why this <metadata> is not the smithdna block, or None when it is:
+    SVG namespace, class="smithdna", nothing inside but JSON text."""
+    def not_json(token):
+        raise ValueError(token)
+
+    if el.tag != "{http://www.w3.org/2000/svg}metadata":
+        return "<metadata> outside the SVG namespace"
+    if el.get("class") != "smithdna":
+        return "<metadata> without class smithdna"
+    if len(el):
+        return "smithdna <metadata> holds more than text"
+    try:
+        # Python's parser accepts NaN and Infinity; JSON has neither.
+        json.loads(el.text or "", parse_constant=not_json)
+    except ValueError:
+        return "smithdna <metadata> is not JSON"
+    return None
+
+
 def check_clean(path: Path):
-    """Spec §7.3: no <metadata>, <script>, display:none groups."""
+    """Spec §7.3: no <metadata> except one smithdna block; no <script>; no
+    display:none groups. Returns (ok, reasons)."""
     SVG = "http://www.w3.org/2000/svg"
     root = _parse_svg_root(path)
     bad = []
-    if root.findall(f".//{{{SVG}}}metadata"):
-        bad.append("<metadata>")
+    metadata = list(root.iter("{*}metadata"))
+    if len(metadata) > 1:
+        bad.append(f"{len(metadata)} <metadata> where one is admitted")
+    bad += filter(None, map(_smithdna_fault, metadata))
     if root.findall(f".//{{{SVG}}}script"):
         bad.append("<script>")
     for el in root.iter():
@@ -100,25 +125,30 @@ def check_clean(path: Path):
 
 def render_png(svg_path: Path, dpi: int):
     import cairosvg
-    return cairosvg.svg2png(url=str(svg_path), dpi=dpi)
+    # Not cairosvg's dpi option: that also multiplies mm font sizes, so at
+    # 300 dpi label text is drawn 3.1 times too big and runs off the label.
+    return cairosvg.svg2png(url=str(svg_path), scale=dpi / 96)
 
 
 def pixel_identical(src: Path, out: Path, dpi=300):
     """Spec §7.4: exported label renders pixel-identical to source artwork.
-    Renders both at dpi; compares. Returns (ok, max_channel_diff, size_note)."""
+    Renders both at dpi; compares every band, colour and alpha.
+    Returns (ok, max_channel_diff, size_note)."""
     from PIL import Image, ImageChops
     import io
     a = Image.open(io.BytesIO(render_png(src, dpi))).convert("RGBA")
     b = Image.open(io.BytesIO(render_png(out, dpi))).convert("RGBA")
     if a.size != b.size:
         return False, None, f"raster size differs {a.size} vs {b.size}"
-    diff = ImageChops.difference(a, b)
-    bbox = diff.getbbox()
+    # Fold the bands into one that holds the worst difference at each pixel.
+    # getbbox() on the RGBA difference would read alpha alone (Pillow's
+    # default), and two opaque renders never differ in alpha.
+    worst = functools.reduce(ImageChops.lighter, ImageChops.difference(a, b).split())
+    bbox = worst.getbbox()
     if bbox is None:
         return True, 0, f"identical at {a.size[0]}x{a.size[1]}px"
-    extrema = diff.getextrema()  # per-channel (min,max)
-    maxdiff = max(hi for _, hi in extrema)
-    return (maxdiff == 0), maxdiff, f"diff bbox {bbox} maxchan {maxdiff}"
+    maxdiff = worst.getextrema()[1]
+    return False, maxdiff, f"diff bbox {bbox} maxchan {maxdiff}"
 
 
 def svg_to_pdf(svg: Path, pdf: Path, tool: str = "inkscape", text_to_path: bool = True):

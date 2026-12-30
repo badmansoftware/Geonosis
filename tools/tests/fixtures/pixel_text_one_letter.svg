@@ -1,0 +1,6 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<svg xmlns="http://www.w3.org/2000/svg" width="45mm" height="19mm" viewBox="0 0 45 19">
+  <title>Test fixture, not a label: text sized in mm, as the labels write it</title>
+  <rect width="45" height="19" fill="#ffffff"/>
+  <text x="12.50" y="12.05" font-family="Arial, Helvetica, sans-serif" font-size="1.30mm" fill="#000000">Fixture B</text>
+</svg>

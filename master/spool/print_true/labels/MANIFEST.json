@@ -4,13 +4,13 @@
   "status": "candidate",
   "authority": "james",
   "act": null,
-  "run": "2026-12-29-harbormaster-github-spool-300",
+  "run": "2026-12-30-harbormaster-github-spool-303",
   "channel": "github",
   "destination": "badmansoftware/Geonosis",
   "path_base": "the root of the destination",
   "totals": {
-    "files": 300,
-    "bytes": 1905256
+    "files": 303,
+    "bytes": 1926348
   },
   "files": [
     {
@@ -158,6 +158,20 @@
       "bytes": 6006,
       "sha256": "76b2e7f076272405e92e9c5ecb5447ed940e1654b0e3624f6f1029219bab0ab8",
       "git_blob_sha1": "22ff005e82c6c8139836ace5983944900af4c6ac",
+      "channel_format_class": "any file (github states no format whitelist; Git blocks blobs over 100 MiB)"
+    },
+    {
+      "path": "master/spool/print_true/labels/abs_gf__41400.svg",
+      "bytes": 6015,
+      "sha256": "14f6796ddf406b8397c99306ea4d17a9fef0abdb1ac53aea451837a1e167a685",
+      "git_blob_sha1": "faadee869e2fcaef16b95f200a44ce5ff6cfe14c",
+      "channel_format_class": "any file (github states no format whitelist; Git blocks blobs over 100 MiB)"
+    },
+    {
+      "path": "master/spool/print_true/labels/abs_gf__41500.svg",
+      "bytes": 6013,
+      "sha256": "703d8f304a13c41f28f4a87fa4a2136c3691b9f8c14a8c61af9430801e796c7c",
+      "git_blob_sha1": "87a2de30eedcacff772d01f663f2073731cfe0da",
       "channel_format_class": "any file (github states no format whitelist; Git blocks blobs over 100 MiB)"
     },
     {
@@ -707,6 +721,13 @@
       "channel_format_class": "any file (github states no format whitelist; Git blocks blobs over 100 MiB)"
     },
     {
+      "path": "master/spool/print_true/labels/pla_aero__14103.svg",
+      "bytes": 6345,
+      "sha256": "83adf3ecf92008678c84d9a84df0fc3fa6e848d6140dcb4e62fcdd232b160277",
+      "git_blob_sha1": "99c67dd4ba81415f8e222c137b5393d1c5e15f6f",
+      "channel_format_class": "any file (github states no format whitelist; Git blocks blobs over 100 MiB)"
+    },
+    {
       "path": "master/spool/print_true/labels/pla_aero__14104.svg",
       "bytes": 6334,
       "sha256": "bde49e99d12ecc5270595051cf3ece0c5bbe00e9fbeeac691db37e4684a1dd09",
@@ -924,6 +945,62 @@
       "channel_format_class": "any file (github states no format whitelist; Git blocks blobs over 100 MiB)"
     },
     {
+      "path": "master/spool/print_true/labels/pla_basic__10900.svg",
+      "bytes": 6676,
+      "sha256": "d50226c01346f2c966f78a46291c0f9393366b1a13bb4e1f9abe72cf56c46b23",
+      "git_blob_sha1": "21184b9677bf0024b5d20b378e63c9db3b9d3660",
+      "channel_format_class": "any file (github states no format whitelist; Git blocks blobs over 100 MiB)"
+    },
+    {
+      "path": "master/spool/print_true/labels/pla_basic__10901.svg",
+      "bytes": 6672,
+      "sha256": "fc611d45ab0b996b514bbd07cb8661fd493ea44f06f8f905be380ed72e778e10",
+      "git_blob_sha1": "47e352164e595ee7fd388723beb0deb4a3c639dc",
+      "channel_format_class": "any file (github states no format whitelist; Git blocks blobs over 100 MiB)"
+    },
+    {
+      "path": "master/spool/print_true/labels/pla_basic__10902.svg",
+      "bytes": 6729,
+      "sha256": "00abef56833ba2e111eccc40fbd74626cb73e4552b6765e301c223f710365a00",
+      "git_blob_sha1": "cee4d43c88ea8f5e5b5b0bde2b24964a2e1e50df",
+      "channel_format_class": "any file (github states no format whitelist; Git blocks blobs over 100 MiB)"
+    },
+    {
+      "path": "master/spool/print_true/labels/pla_basic__10903.svg",
+      "bytes": 6670,
+      "sha256": "1475dddb66006dc5ccd030ad85acc95fcff931056215619d458c43c9962ad0a2",
+      "git_blob_sha1": "c33d562cfe33a5952c94b3632fdb96b444ec93e3",
+      "channel_format_class": "any file (github states no format whitelist; Git blocks blobs over 100 MiB)"
+    },
+    {
+      "path": "master/spool/print_true/labels/pla_basic__10904.svg",
+      "bytes": 6666,
+      "sha256": "27c53f0e50e6621646c815f8f62feac16ae17b0d0c79675c0fdff96188697b29",
+      "git_blob_sha1": "68e800a2313205be21fc8bcabbba8bb09e29c967",
+      "channel_format_class": "any file (github states no format whitelist; Git blocks blobs over 100 MiB)"
+    },
+    {
+      "path": "master/spool/print_true/labels/pla_basic__10905.svg",
+      "bytes": 6737,
+      "sha256": "76f241e32f8ff2653c76150090ba2ed99736381c7f107610ec72975356ea5bca",
+      "git_blob_sha1": "9542eab96703b21ef03d41be220c6541f56c53fe",
+      "channel_format_class": "any file (github states no format whitelist; Git blocks blobs over 100 MiB)"
+    },
+    {
+      "path": "master/spool/print_true/labels/pla_basic__10906.svg",
+      "bytes": 6668,
+      "sha256": "db4e5a01fd76ac4d5c5a4508879e73d087402420bd3328d60bee219c67efbd86",
+      "git_blob_sha1": "638d1b3deb851beeca52c739b1ebc1d608c0f471",
+      "channel_format_class": "any file (github states no format whitelist; Git blocks blobs over 100 MiB)"
+    },
+    {
+      "path": "master/spool/print_true/labels/pla_basic__10907.svg",
+      "bytes": 6735,
+      "sha256": "ff51af5f2efe74d976b4ec9c730882e8d8efa23d5a45993841db1bfd8dcdf1fd",
+      "git_blob_sha1": "d3b54accc030b77741bb2b1ef133c97ea91e355e",
+      "channel_format_class": "any file (github states no format whitelist; Git blocks blobs over 100 MiB)"
+    },
+    {
       "path": "master/spool/print_true/labels/pla_cf__14100.svg",
       "bytes": 6004,
       "sha256": "71d6a1dc7f25accf6ef4585bcda421fe7d94f2a31290825218739a4c61872d4f",
@@ -970,13 +1047,6 @@
       "bytes": 6016,
       "sha256": "ae9d1f96b998183a72338f8a668facda145190203d946a295c8debe441dd3b6b",
       "git_blob_sha1": "fe148c4b1702009a27689a36754dbef04969cefb",
-      "channel_format_class": "any file (github states no format whitelist; Git blocks blobs over 100 MiB)"
-    },
-    {
-      "path": "master/spool/print_true/labels/pla_dynamic__15100.svg",
-      "bytes": 6469,
-      "sha256": "bf66a085b65520f05d31a58cbe7b426466cf7c68e0510dc177453fd002d9dd63",
-      "git_blob_sha1": "68fad94e712c0d5e1b1b68c992c66807f17f1927",
       "channel_format_class": "any file (github states no format whitelist; Git blocks blobs over 100 MiB)"
     },
     {
@@ -1040,97 +1110,6 @@
       "bytes": 6028,
       "sha256": "8135092ef09918454c52fca9311956bcf983556129117d4777f373e1d2a57bd4",
       "git_blob_sha1": "0c77f2898e7da51b45e12189fa56fb837ae2ef67",
-      "channel_format_class": "any file (github states no format whitelist; Git blocks blobs over 100 MiB)"
-    },
-    {
-      "path": "master/spool/print_true/labels/pla_lite__16100.svg",
-      "bytes": 6347,
-      "sha256": "ad1c2839e4d7f4985d0272f6fb3fc6683ddd65817e83e96e0b29c7cf17cbc93c",
-      "git_blob_sha1": "f99cef4f8cb8c0c8813b8180139da000ed3854e3",
-      "channel_format_class": "any file (github states no format whitelist; Git blocks blobs over 100 MiB)"
-    },
-    {
-      "path": "master/spool/print_true/labels/pla_lite__16101.svg",
-      "bytes": 6345,
-      "sha256": "00442021e2e0cccbe7186a7a91b94be393fc46fce58432a0d9d0ae73ecde1326",
-      "git_blob_sha1": "f79778644b788910a2fc0f68780453183fe28cfb",
-      "channel_format_class": "any file (github states no format whitelist; Git blocks blobs over 100 MiB)"
-    },
-    {
-      "path": "master/spool/print_true/labels/pla_lite__16102.svg",
-      "bytes": 6355,
-      "sha256": "64d087203a988ce0f1394c8767881c6f021dcba988bc5f151c7330b41018a45d",
-      "git_blob_sha1": "6b6739e3988cddea9d69bee9829c31fe1202bd71",
-      "channel_format_class": "any file (github states no format whitelist; Git blocks blobs over 100 MiB)"
-    },
-    {
-      "path": "master/spool/print_true/labels/pla_lite__16103.svg",
-      "bytes": 6347,
-      "sha256": "d479b1cabe1579f51b4ec7ac8c624cc4c822c545436a412751753949927d3799",
-      "git_blob_sha1": "116350f9a1901502fdc157dbc61eb15832c275e0",
-      "channel_format_class": "any file (github states no format whitelist; Git blocks blobs over 100 MiB)"
-    },
-    {
-      "path": "master/spool/print_true/labels/pla_lite__16200.svg",
-      "bytes": 6343,
-      "sha256": "d498e802692ad526fca953ba56bd9bf3ebd6819ecff2b02b618c568bac2a4872",
-      "git_blob_sha1": "3aa78028ff343bbb004ad66ec8ebbe044ff8ce07",
-      "channel_format_class": "any file (github states no format whitelist; Git blocks blobs over 100 MiB)"
-    },
-    {
-      "path": "master/spool/print_true/labels/pla_lite__16301.svg",
-      "bytes": 6349,
-      "sha256": "eb6335967f09861c14fea20688f7b0853c5e4907dbc90e0dffb3df3671c50e92",
-      "git_blob_sha1": "834927a75a7b197f2f4171b1390713338c300ab8",
-      "channel_format_class": "any file (github states no format whitelist; Git blocks blobs over 100 MiB)"
-    },
-    {
-      "path": "master/spool/print_true/labels/pla_lite__16400.svg",
-      "bytes": 6349,
-      "sha256": "8279e26d20a0e699b964a3ff73c7e3ec99a486e14070ff285c003d8c9cfcecad",
-      "git_blob_sha1": "1268a99634f6ba20710abcb58eb22a6461c069c6",
-      "channel_format_class": "any file (github states no format whitelist; Git blocks blobs over 100 MiB)"
-    },
-    {
-      "path": "master/spool/print_true/labels/pla_lite__16401.svg",
-      "bytes": 6369,
-      "sha256": "35282a4cf54645ab166d8ad911efe1e7e74051ae9d1e049edda056ddf74281e5",
-      "git_blob_sha1": "a6889883c39f537a83e8f55fdd54fa233df642bd",
-      "channel_format_class": "any file (github states no format whitelist; Git blocks blobs over 100 MiB)"
-    },
-    {
-      "path": "master/spool/print_true/labels/pla_lite__16501.svg",
-      "bytes": 6347,
-      "sha256": "794dafaa488f5320f963512e0df60461d1fc6c95920d894c1a5946ced93ac3c2",
-      "git_blob_sha1": "2773e652ce6b3dc5f941b96a752fdc80bfae4e71",
-      "channel_format_class": "any file (github states no format whitelist; Git blocks blobs over 100 MiB)"
-    },
-    {
-      "path": "master/spool/print_true/labels/pla_lite__16600.svg",
-      "bytes": 6345,
-      "sha256": "3545ba712c27aedcec9a556ae19229c356e5ce3611dd2281775ea96a919918e6",
-      "git_blob_sha1": "29c16cae0a38a82355fb8d47c04bcb71644583ee",
-      "channel_format_class": "any file (github states no format whitelist; Git blocks blobs over 100 MiB)"
-    },
-    {
-      "path": "master/spool/print_true/labels/pla_lite__16601.svg",
-      "bytes": 6345,
-      "sha256": "2f0c7381a9eb1ec5d6917bd61534257897347e9f98dcc4fd0dfd1508370c5cb5",
-      "git_blob_sha1": "aa61b869f252b75ee830b08ad826d326d8e2c3be",
-      "channel_format_class": "any file (github states no format whitelist; Git blocks blobs over 100 MiB)"
-    },
-    {
-      "path": "master/spool/print_true/labels/pla_lite__16700.svg",
-      "bytes": 6359,
-      "sha256": "c476fa7424323808c3d64d55ace6c5fcb45ad9e1980c5930fb18daed7ef05447",
-      "git_blob_sha1": "34be856c98711537acbfe2dff6e800f21ae50b3b",
-      "channel_format_class": "any file (github states no format whitelist; Git blocks blobs over 100 MiB)"
-    },
-    {
-      "path": "master/spool/print_true/labels/pla_lite__16800.svg",
-      "bytes": 6359,
-      "sha256": "f7db252d21a565d6b3acba056db0296a0b53b94a416ba822aed5f2b2be18253d",
-      "git_blob_sha1": "5879647d756b76ddf09913f0043025ee5649ea88",
       "channel_format_class": "any file (github states no format whitelist; Git blocks blobs over 100 MiB)"
     },
     {
@@ -1600,6 +1579,48 @@
       "bytes": 6667,
       "sha256": "704a37344baf1fb178184a87d02fd4894d91f32c5d78b961f536f905afd92102",
       "git_blob_sha1": "842d4529b518c9c19aa2715389664e35e3e73fa0",
+      "channel_format_class": "any file (github states no format whitelist; Git blocks blobs over 100 MiB)"
+    },
+    {
+      "path": "master/spool/print_true/labels/pla_silk_plus__13109.svg",
+      "bytes": 6368,
+      "sha256": "d3f665e488defb6e863484b12f905249ad17b63d80192e0e84af7713de8bc08b",
+      "git_blob_sha1": "cf3d96cd6ae6d0500cd3cc7979ee2b05ecbd607c",
+      "channel_format_class": "any file (github states no format whitelist; Git blocks blobs over 100 MiB)"
+    },
+    {
+      "path": "master/spool/print_true/labels/pla_silk_plus__13110.svg",
+      "bytes": 6366,
+      "sha256": "39d0f405f0c2357e552f923cf4583555d9ce2cd1a8499b84c828d3d612c97234",
+      "git_blob_sha1": "1c1f2c36dacb38037fdb8e7dfc0d1c90dadb9e72",
+      "channel_format_class": "any file (github states no format whitelist; Git blocks blobs over 100 MiB)"
+    },
+    {
+      "path": "master/spool/print_true/labels/pla_silk_plus__13207.svg",
+      "bytes": 6364,
+      "sha256": "3f893c137ebc49589fc9991b49ea19befe1da65a0a9edd4713e1f80acf582f25",
+      "git_blob_sha1": "49caab9b3491898a53dc3bc813149b447b054e3d",
+      "channel_format_class": "any file (github states no format whitelist; Git blocks blobs over 100 MiB)"
+    },
+    {
+      "path": "master/spool/print_true/labels/pla_silk_plus__13405.svg",
+      "bytes": 6364,
+      "sha256": "82b5177b2e4a2aed5c8ea87f08cae22cf3c6b63ec65e0d02bdf411cfa3f82d58",
+      "git_blob_sha1": "a0f07a3bf4a2c5518c84036f7606321c61bd1859",
+      "channel_format_class": "any file (github states no format whitelist; Git blocks blobs over 100 MiB)"
+    },
+    {
+      "path": "master/spool/print_true/labels/pla_silk_plus__13604.svg",
+      "bytes": 6364,
+      "sha256": "3220193725140dd6184744661d6d4dec74749f7241faeea4c2aebdd5efda1d35",
+      "git_blob_sha1": "4a36334d87b2b9afb9fbc54caaa7f231cdbccaa0",
+      "channel_format_class": "any file (github states no format whitelist; Git blocks blobs over 100 MiB)"
+    },
+    {
+      "path": "master/spool/print_true/labels/pla_silk_plus__13702.svg",
+      "bytes": 6368,
+      "sha256": "14fbaf899570c894c9466bbb3e8a82a32266e92808ea7f98fd5a0f981a833e14",
+      "git_blob_sha1": "cab61c21cc08f286618c70acdb33d4ef39162ca0",
       "channel_format_class": "any file (github states no format whitelist; Git blocks blobs over 100 MiB)"
     },
     {

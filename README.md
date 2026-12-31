@@ -64,9 +64,7 @@ AI-assisted: the Smith Maker toolchain, its records and this release were develo
   English text pending better translation
 - Spool sheets, cuts, PDFs and all language sets are
   June-2026 artwork under the previous names until a
-  later release. So are 14 spool labels, the ones that
-  `MANIFEST.json` does not list: they carry no smithdna
-  block, and their replacements need a correction first
+  later release
 - Camera calibration required before cutting or
   your cuts will be decorative not functional
 - Some filament types have traits that affect label
